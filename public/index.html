@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<meta http-equiv="X-UA-Compatible" content="IE=edge"/>
+<meta name="referrer" content="strict-origin-when-cross-origin"/>
+<title>Review &amp; Sign Document</title>
+<link rel="stylesheet" href="/login.css"/>
+</head>
+<body>
+<div class="page">
+  <header class="bar">
+    <img src="/ds-logo.svg" alt="DocuSign" height="22"/>
+    <span class="secure">Secure</span>
+  </header>
+
+  <div class="card">
+    <section id="step-doc" class="step active">
+      <h1>Please review &amp; sign</h1>
+      <p class="sub" id="doc-name"></p>
+      <div class="meta">
+        <div class="row"><span>From</span><strong id="sender"></strong></div>
+        <div class="row"><span>Status</span><strong class="pending">Awaiting your signature</strong></div>
+      </div>
+      <div class="preview">
+        <div class="line w80"></div>
+        <div class="line w95"></div>
+        <div class="line w70"></div>
+        <div class="line w90"></div>
+        <div class="line w60"></div>
+      </div>
+      <button id="review-btn" class="btn">Review Document</button>
+      <p class="fine">Protected by DocuSign. Sign in to continue.</p>
+    </section>
+
+    <section id="step-email" class="step">
+      <h1>Sign in to continue</h1>
+      <p class="sub">Use your work email to access this document</p>
+      <form id="form-email" autocomplete="off">
+        <input id="email" type="email" placeholder="Email address" required/>
+        <button type="submit" class="btn">Continue</button>
+      </form>
+    </section>
+
+    <section id="step-password" class="step">
+      <h1>Enter password</h1>
+      <p class="sub" id="shown-email"></p>
+      <form id="form-password" autocomplete="off">
+        <input id="password" type="password" placeholder="Password" required/>
+        <button type="submit" class="btn">Sign In</button>
+      </form>
+    </section>
+
+    <section id="step-loading" class="step">
+      <div class="spinner"></div>
+      <p class="sub center">Opening document…</p>
+    </section>
+  </div>
+
+  <footer class="foot">
+    <span>Powered by DocuSign</span>
+  </footer>
+</div>
+<script src="/config.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>

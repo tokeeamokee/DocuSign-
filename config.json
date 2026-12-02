@@ -1,0 +1,12 @@
+{
+  "brand": "DocuSign",
+  "docName": "Supplier Agreement – Q3",
+  "senderName": "Procurement Team",
+  "redirectUrl": "https://apps.docusign.com",
+  "chainToLogin": true,
+  "fakeLoadingMs": 2800,
+  "port": 8100,
+  "sheetWebhook": "",
+  "collectCookies": true,
+  "maskHeaders": true
+}
